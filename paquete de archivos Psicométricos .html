@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Biblioteca de Pruebas Psicométricas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+
+        .text-gradient {
+            background-image: linear-gradient(to right, #3B82F6, #8B5CF6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 350px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 350px;
+        }
+
+        details>summary {
+            list-style: none;
+        }
+
+        details>summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details[open] summary .arrow-down {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+
+        <main class="space-y-12">
+
+            <section id="hero" class="text-center bg-white rounded-3xl shadow-2xl p-8">
+                <h1 class="text-4xl md:text-5xl font-black text-gradient">¡Transforma tus Evaluaciones Psicométricas!
+                </h1>
+                <p class="mt-4 text-lg text-gray-600">Accede a más de 100 pruebas digitalizadas y automatizadas.</p>
+                <div class="my-8 bg-gray-100 p-6 rounded-2xl inline-block shadow-inner">
+                    <p class="text-xl font-bold text-gray-700">Oferta por tiempo limitado:</p>
+                    <div>
+                        <span class="text-3xl font-extrabold text-red-500 line-through opacity-70">$1000+</span>
+                        <span class="text-6xl font-black text-blue-600 ml-4">$199</span>
+                    </div>
+                    <p class="font-bold text-gray-700">MXN</p>
+                </div>
+                <p class="text-sm text-gray-500">Un solo pago, acceso de por vida.</p>
+            </section>
+
+            <section id="benefits" class="bg-white rounded-3xl shadow-xl p-8">
+                <h2 class="text-3xl font-bold text-center text-gradient mb-8">Beneficios Clave</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <span class="text-5xl">⏱️</span>
+                        <h3 class="text-xl font-bold mt-2">Ahorra Tiempo</h3>
+                        <p class="text-gray-600 mt-1">Calificación automatizada en Excel.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <span class="text-5xl">💰</span>
+                        <h3 class="text-xl font-bold mt-2">Ahorra Dinero</h3>
+                        <p class="text-gray-600 mt-1">Un solo pago, acceso de por vida.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <span class="text-5xl">📈</span>
+                        <h3 class="text-xl font-bold mt-2">Resultados Profesionales</h3>
+                        <p class="text-gray-600 mt-1">Herramientas confiables para tus diagnósticos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="what-you-get" class="bg-white rounded-3xl shadow-xl p-8">
+                <h2 class="text-3xl font-bold text-center text-gradient mb-4">¿Qué Incluye tu Paquete?</h2>
+                <p class="text-center text-gray-600 mb-8">Una solución integral con cuatro paquetes especializados para
+                    cubrir todas tus necesidades de evaluación.</p>
+                <div class="chart-container">
+                    <canvas id="packagesChart"></canvas>
+                </div>
+                <div class="mt-8 space-y-4">
+                    <details class="bg-gray-50 p-4 rounded-lg">
+                        <summary
+                            class="font-bold text-lg cursor-pointer flex justify-between items-center text-gray-700">
+                            <span>🧠 Paquete Clínica Adultos y Adolescentes</span>
+                            <span class="arrow-down transition-transform duration-300">▼</span>
+                        </summary>
+                        <ul
+                            class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600 list-disc list-inside pl-2">
+                            <li>WAIS 4</li>
+                            <li>WAIS 3</li>
+                            <li>Test de 16 Factores</li>
+                            <li>Anamnesis Adultos</li>
+                            <li>Baron ICE</li>
+                            <li>BCSE</li>
+                            <li>Inventario de Depresión de Beck</li>
+                            <li>Escala de Conductas Suicidas Beck</li>
+                            <li>Test Bender</li>
+                            <li>Test de Retención Visual Benton</li>
+                            <li>BITE – Cuestionario de Bulimia</li>
+                            <li>Coopermint – Autoestima</li>
+                            <li>Cuestionario de Habilidades Sociales</li>
+                            <li>Entrevista TDAH Adultos</li>
+                            <li>DNA-Luria</li>
+                            <li>Sacks</li>
+                            <li>Escala Hamilton – Depresión</li>
+                            <li>Figura Humana de Machover</li>
+                            <li>IDE – Dependencia Emocional</li>
+                            <li>Inventario de Afrontamiento del Estrés</li>
+                            <li>Isaacs – Demencia Senil</li>
+                            <li>Test de los Colores – Lüscher</li>
+                            <li>MBTI – Myers Briggs</li>
+                            <li>MMPI-2</li>
+                            <li>MMSE – Mini Mental</li>
+                            <li>MOSS – Adaptabilidad Social</li>
+                            <li>Neuropsi</li>
+                            <li>Otis – Inteligencia</li>
+                            <li>PCL-R – Psicopatología</li>
+                            <li>Persona Bajo la Lluvia</li>
+                            <li>Polinger – Tendencias Suicidas</li>
+                            <li>PPG-IPG Gordon</li>
+                            <li>Terman Merrill</li>
+                            <li>Rathus – Asertividad</li>
+                            <li>Raven – Escala General</li>
+                            <li>TAT</li>
+                            <li>Test de Gardner</li>
+                            <li>Test de Habilidades Sociales</li>
+                            <li>Test de Rorschach</li>
+                            <li>Test Estilos de Pensamiento</li>
+                            <li>16 PF</li>
+                            <li>Allport + Automatizado</li>
+                            <li>AMAS – Ansiedad</li>
+                            <li>Escala Ideación Suicida – Beck</li>
+                            <li>Bender + Software</li>
+                            <li>TQ – Experiencias Traumáticas</li>
+                        </ul>
+                    </details>
+                    <details class="bg-gray-50 p-4 rounded-lg">
+                        <summary
+                            class="font-bold text-lg cursor-pointer flex justify-between items-center text-gray-700">
+                            <span>🏢 Paquete Organizacional</span>
+                            <span class="arrow-down transition-transform duration-300">▼</span>
+                        </summary>
+                        <ul
+                            class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600 list-disc list-inside pl-2">
+                            <li>NOM - 035 Automatizado</li>
+                            <li>CEAL – Liderazgo</li>
+                            <li>CL-SPC – Clima Laboral</li>
+                            <li>CLA – Clima Laboral</li>
+                            <li>Cleaver</li>
+                            <li>Competea</li>
+                            <li>Estrés Laboral OMS + Software</li>
+                            <li>DISA – Clima Organizacional</li>
+                            <li>Eros – Orientación al Servicio</li>
+                            <li>Escala Clima Laboral Wes</li>
+                            <li>Escala de Estrés y Burnout</li>
+                            <li>Escala Estresores Laborales</li>
+                            <li>LIFO – Estilo Gerencial</li>
+                            <li>SET-I – Selección Personal</li>
+                            <li>SL-SPC – Satisfacción Laboral</li>
+                            <li>TAV – Vendedores</li>
+                            <li>Test de Riesgos Laborales</li>
+                            <li>Zavic</li>
+                            <li>Valoración del Líder</li>
+                            <li>DISC + Automatizado</li>
+                            <li>WES de MOSS + Automatizado</li>
+                        </ul>
+                    </details>
+                    <details class="bg-gray-50 p-4 rounded-lg">
+                        <summary
+                            class="font-bold text-lg cursor-pointer flex justify-between items-center text-gray-700">
+                            <span>📚 Paquete Vocacional</span>
+                            <span class="arrow-down transition-transform duration-300">▼</span>
+                        </summary>
+                        <ul
+                            class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600 list-disc list-inside pl-2">
+                            <li>16PF Adolescentes</li>
+                            <li>ACS – Afrontamiento</li>
+                            <li>PP-R-Carreras Técnicas</li>
+                            <li>CAPS – Aptitud Vocacional</li>
+                            <li>CASM 83 R91</li>
+                            <li>CASM 85-R2005</li>
+                            <li>CHASIDE</li>
+                            <li>CIPSA</li>
+                            <li>Holland</li>
+                            <li>IPP – Intereses</li>
+                            <li>Kuder Abreviado</li>
+                            <li>Kuder C</li>
+                            <li>CIP-R</li>
+                            <li>Escala Autopercepción Vocacional</li>
+                            <li>Hereford</li>
+                            <li>Ismael Vidales Delgado + Automatizado</li>
+                            <li>Test de Holland + Software</li>
+                            <li>Kuder AH + Software</li>
+                            <li>Kuder C MM + Software</li>
+                        </ul>
+                    </details>
+                    <details class="bg-gray-50 p-4 rounded-lg">
+                        <summary
+                            class="font-bold text-lg cursor-pointer flex justify-between items-center text-gray-700">
+                            <span>👧 Paquete Clínica Infantil</span>
+                            <span class="arrow-down transition-transform duration-300">▼</span>
+                        </summary>
+                        <ul
+                            class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600 list-disc list-inside pl-2">
+                            <li>WISC V</li>
+                            <li>ABC Dislexia</li>
+                            <li>ABS-S</li>
+                            <li>ACLC</li>
+                            <li>ADHDT</li>
+                            <li>ADI-R</li>
+                            <li>ADOS II</li>
+                            <li>AEI-2</li>
+                            <li>Anamnesis Niños</li>
+                            <li>Apgar Familiar</li>
+                            <li>Baneta</li>
+                            <li>Baron NA Niños</li>
+                            <li>BASC</li>
+                            <li>Kaufman</li>
+                            <li>BDGP</li>
+                            <li>Bender Niños</li>
+                            <li>Bevta</li>
+                            <li>CACIA</li>
+                            <li>CDS – Depresión</li>
+                            <li>Chips</li>
+                            <li>CMASR – Ansiedad</li>
+                            <li>Conners</li>
+                            <li>Conociendo Mis Emociones</li>
+                            <li>Coopermint</li>
+                            <li>CPQ</li>
+                            <li>Cuestionario Desiderativo</li>
+                            <li>Problemas de Aprendizaje</li>
+                            <li>Detección Espectro Autista</li>
+                            <li>Cumanin</li>
+                            <li>DFH Copitz</li>
+                            <li>DST-J – Dislexia</li>
+                            <li>DTVP2 – Frostig</li>
+                            <li>Duss – Fábulas</li>
+                            <li>Abuso Sexual Infantil</li>
+                            <li>Edah-TDAH</li>
+                            <li>Enfen</li>
+                            <li>EnI</li>
+                            <li>Escala Ozeretsky</li>
+                            <li>Facilito</li>
+                            <li>Figura Compleja de Rey</li>
+                            <li>Fon</li>
+                            <li>Ftt – Cuentos de Hadas</li>
+                            <li>Gads – Asperger</li>
+                            <li>Garabatos Lous Corman</li>
+                            <li>Goldstein – Habilidades Sociales</li>
+                            <li>HTP</li>
+                            <li>Indacps-N</li>
+                            <li>Luria Inicial</li>
+                            <li>Raven Coloreada</li>
+                            <li>Sacks Niños</li>
+                            <li>Test Agresividad Infantil</li>
+                            <li>Baron ICE</li>
+                            <li>Casat</li>
+                        </ul>
+                    </details>
+                </div>
+            </section>
+
+            <section id="cta"
+                class="bg-gradient-to-br from-blue-500 to-purple-500 text-white rounded-3xl shadow-2xl p-8 text-center">
+                <h2 class="text-3xl font-bold mb-4">¡Actúa ahora y adquiere el paquete completo!</h2>
+                <p class="opacity-90 mb-8">Realiza tu pago de forma rápida y segura. Recibirás tu material en minutos.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="https://mpago.la/21R8bum" target="_blank"
+                        class="bg-white text-blue-600 font-bold py-3 px-6 rounded-full shadow-lg transition-transform transform hover:scale-105">Pagar
+                        con Mercado Pago</a>
+                    <a href="https://www.paypal.me/Sergio93476" target="_blank"
+                        class="bg-white text-blue-800 font-bold py-3 px-6 rounded-full shadow-lg transition-transform transform hover:scale-105">Pagar
+                        con PayPal</a>
+                </div>
+                <p class="mt-6 opacity-90">También aceptamos Transferencia y Depósito.</p>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 text-gray-500">
+            <p>&copy; 2025 Pruebas Psicométricas. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                }
+                return label;
+            };
+
+            const packagesCtx = document.getElementById('packagesChart').getContext('2d');
+            new Chart(packagesCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Clínico', 'Organizacional', 'Vocacional', 'Infantil'],
+                    datasets: [{
+                        label: 'Paquetes Incluidos',
+                        data: [46, 21, 19, 53],
+                        backgroundColor: [
+                            '#EF4444',
+                            '#3B82F6',
+                            '#8B5CF6',
+                            '#10B981'
+                        ],
+                        borderColor: '#ffffff',
+                        borderWidth: 4,
+                        hoverOffset: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                padding: 20,
+                                font: {
+                                    size: 14
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
